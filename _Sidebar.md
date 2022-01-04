@@ -1,3 +1,4 @@
+## Personal
 - [[Appointments]]
 - [[Academics]]
 - [[Presentations]]
