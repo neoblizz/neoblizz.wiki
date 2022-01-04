@@ -1,5 +1,8 @@
-## [[Home]]
-- [Muhammad Osama](https://drive.google.com/file/d/1dLBFb66X3oLZ64fU098J1tAPkoFiotyt/view?usp=sharing)
+## 🐧 [[Home]]
+- mosama at ucdavis dot edu
+- [github/neoblizz](https://github.com/neoblizz)
+- [Resume](https://drive.google.com/file/d/1dLBFb66X3oLZ64fU098J1tAPkoFiotyt/view?usp=sharing)
+- [LinkedIn](https://www.linkedin.com/in/muhammado/)
 
 ## 🐦 Personal
 - [[Appointments]]
