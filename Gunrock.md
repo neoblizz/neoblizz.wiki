@@ -45,5 +45,7 @@ I have been part of the gunrock team since I joined the research group in 2015, 
 - Unit testing framework
 
 [^1]: Yangzihao Wang, Yuechao Pan, Andrew Davidson, Yuduo Wu, Carl Yang, Leyuan Wang, **Muhammad Osama**, Chenshan Yuan, Weitang Liu, Andy T. Riffel, and John D. Owens. **Gunrock: GPU Graph Analytics.** ACM Transactions on Parallel Computing, 4(1):3:1–3:49, August 2017.
+
 [^2]: Gunrock: GPU Graph Analytics (url: https://github.com/gunrock/gunrock/releases)
+
 [^3]: **Muhammad Osama**, Minh Truong, Carl Yang, Aydin Buluç and John D. Owens. **Graph Coloring on the GPU.** In Proceedings of the 33rd IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW '19, pages 231–240, May 2019.
