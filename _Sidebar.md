@@ -6,6 +6,6 @@
 - [[Professional Reviewing]]
 
 ## 🐤 Research Projects
-- [[Gunrock]]
+- [[Gunrock]] - GPU Graph Analytics
 - [[Load-balancing]]
-- [[Essentials]]
+- [[Essentials]] - GPU/C++ Graph Analytics Simplified
