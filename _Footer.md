@@ -1,1 +1,1 @@
-**Muhammad Osama © 2022**
+Muhammad Osama © 2022
