@@ -21,7 +21,7 @@
 - [[Blender & Inverse Kinematics]]
 - [[CUDAGL]]
 - [[CUPTI++]]
-- ...
+- [Capturing Conditional Inheritance in C++](https://gist.github.com/neoblizz/254fc21a137346591f0b99e77b7469d2)
 
 ## 🐔 Future Projects/Ideas
 - ...
