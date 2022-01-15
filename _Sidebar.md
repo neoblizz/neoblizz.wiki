@@ -18,3 +18,6 @@
 
 ## 🐣 Fun Projects
 - [[Boids++]]
+- [[Blender & Inverse Kinematics]]
+- [[CUDAGL]]
+- [[CUPTI++]]
