@@ -21,3 +21,7 @@
 - [[Blender & Inverse Kinematics]]
 - [[CUDAGL]]
 - [[CUPTI++]]
+- ...
+
+## 🐔 Future Projects/Ideas
+- ...
