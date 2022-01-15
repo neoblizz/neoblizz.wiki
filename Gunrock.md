@@ -27,7 +27,7 @@ I have been part of the gunrock team since I joined the research group in 2015, 
 
 #### (2) Gunrock's core contributions
 - Helped refactor code along with Yuechao Pan (v1.x)[^2]
-- [Gunrock/Essentials](https://github.com/gunrock/essentials): modern C++ based refactor
+- [Gunrock/Essentials](https://github.com/gunrock/essentials/wiki): modern C++ based refactor
 - Improved load-balancing schemes, more on that later
 - Profiling of some of the core kernels
 - NVIDIA's architecture tuning for Pascal, Volta and Turing
