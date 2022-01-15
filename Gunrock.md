@@ -1,6 +1,6 @@
 
 ## :chart_with_upwards_trend: [An answer for programmable GPU graph anaytics.](https://github.com/gunrock/gunrock)
-Gunrock is a GPU Graph Analytics library developed by our research group at University of California, Davis. Originated from a DARPA project, Gunrock has become a fully featured library with extensive support for variety of different graph applications on the GPU[^1].
+Gunrock is a GPU Graph Analytics library developed by our research group at University of California, Davis. Originated from a DARPA project, Gunrock has become a fully featured library with extensive support for a variety of different graph applications on the GPU[^1].
 
 - [RAPIDS](https://rapids.ai/)
 - [NVIDIA Accelerated Libraries](https://developer.nvidia.com/gpu-accelerated-libraries)
@@ -8,8 +8,8 @@ Gunrock is a GPU Graph Analytics library developed by our research group at Univ
 ## 🤓 Understanding gunrock.
 A simple way to understand Gunrock's programming model is to understand its *frontier* abstraction. A frontier in gunrock is just a group of vertices or edges in a graph, which you can operate on in parallel using operators provided within the library. Gunrock does a great job at abstracting away the complexity of programming fast-performing graph algorithms on the GPU from the actual algorithm you are trying to express.
 
-## 🎉 My contributions to gunrock.
-I have been part of the gunrock team since I joined the research group in 2015, and I have learned a lot since then. As a gunrock developer, I will divide my contributions up into different layers library development;
+## 🎉 [My contributions to gunrock.](https://github.com/gunrock/gunrock/graphs/contributors?from=2013-10-20&to=2022-01-15&type=c)
+I have been part of the gunrock team since I joined the research group in 2015, and I have learned a lot since then. As a gunrock developer, I will divide my contributions up into different layers of library development;
 
 * Project management and infrastructure
 * Gunrock's core contributions
@@ -30,7 +30,7 @@ I have been part of the gunrock team since I joined the research group in 2015, 
 - [Gunrock/Essentials](https://github.com/gunrock/essentials/wiki): modern C++ based refactor
 - Improved load-balancing schemes, more on that later
 - Profiling of some of the core kernels
-- NVIDIA's architecture tuning for Pascal, Volta and Turing
+- NVIDIA's architecture tuning for Pascal, Volta, and Turing
 
 #### (3) Application-level contributions
 - Graph Coloring[^3]
