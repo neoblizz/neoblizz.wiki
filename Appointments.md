@@ -3,6 +3,7 @@
 [2015 - Present] **Graduate Researcher** – *Institute of Data Analysis and Visualization*
 - GPU Load-Balancing Library for Irregular Workloads
 - Gunrock: GPU Graph Analytics
+- Essentials: Simplified GPU Graph Analytics using CUDA/C++
 
 ### 🍃 NVIDIA -- Santa Clara, CA
 [Summer 2019/20] **Research Intern** – *Programming Systems and Applications Research Group*
