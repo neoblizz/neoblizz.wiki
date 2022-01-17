@@ -25,4 +25,6 @@
 
 ## 🐔 Future Projects/Ideas
 - [`__ignore__`](https://gist.github.com/neoblizz/0a7dcebac76ab6c703d502b70e18a2e2) keyword for GPU-side code
+- Guide to CUDA Optimizations
+- 
 - ...
