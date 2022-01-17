@@ -29,7 +29,13 @@ Some research, some fun stuff.
 Projects I have planned for the future.
 - [`__ignore__`](https://gist.github.com/neoblizz/0a7dcebac76ab6c703d502b70e18a2e2) keyword (CUDA)
 - Guide to CUDA Optimizations
+
 - ...
 
 ## 🦉 Journey
 My personal blog.
+
+## 🕊️ Notes
+Random, useful notes.
+- [Streams synchronization](https://gist.github.com/neoblizz/add4e3fde36fb6628eaf7c2277112844) by Stephen Jones
+- [Streaming data as iterators](https://gist.github.com/neoblizz/8562bdea7cd39132498a4e3ddfd9efa4)
