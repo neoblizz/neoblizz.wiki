@@ -12,11 +12,13 @@
 - [[Professional Reviewing]]
 
 ## 🐤 Research Projects
+Ph.D. works and important research contributions.
 - [[Gunrock]] - GPU Graph Analytics
 - [[Load-balancing]] - Irregular-Parallel Computations on GPUs
 - [[Essentials]] - GPU/C++ Graph Analytics Simplified
 
 ## 🐣 Fun Projects
+Some research, some fun stuff.
 - [[Boids++]]
 - [[Blender & Inverse Kinematics]]
 - [[CUDAGL]]
@@ -24,7 +26,10 @@
 - [Capturing Conditional Inheritance in C++](https://gist.github.com/neoblizz/254fc21a137346591f0b99e77b7469d2)
 
 ## 🐔 Future Projects/Ideas
+Projects I have planned for the future
 - [`__ignore__`](https://gist.github.com/neoblizz/0a7dcebac76ab6c703d502b70e18a2e2) keyword for GPU-side code
 - Guide to CUDA Optimizations
-- 
 - ...
+
+## 🦉 Journey
+My personal blog.
