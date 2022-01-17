@@ -24,4 +24,5 @@
 - [Capturing Conditional Inheritance in C++](https://gist.github.com/neoblizz/254fc21a137346591f0b99e77b7469d2)
 
 ## 🐔 Future Projects/Ideas
+- [`__ignore__`](https://gist.github.com/neoblizz/0a7dcebac76ab6c703d502b70e18a2e2) keyword for GPU-side code.
 - ...
