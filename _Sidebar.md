@@ -33,6 +33,7 @@ Projects I have planned for the future.
 
 ## 🦉 Journey
 My personal blog.
+- ...
 
 ## 🕊️ Notes
 Random, useful notes.
