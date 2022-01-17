@@ -19,7 +19,7 @@ Meet me, **Muhammad Osama**. I intend to use this page as means to document what
 ![Github Streak](https://github-readme-streak-stats.herokuapp.com/?user=neoblizz&theme=dracula)
 
 ### :mushroom: Featured research.
-Star the following projects to support me --- thank you!
+Star the following projects to support me — thank you!
 
 [![Gunrock Card](https://github-readme-stats.vercel.app/api/pin?username=gunrock&repo=gunrock&theme=dracula)](https://github.com/gunrock/gunrock)
 [![Essentials Card](https://github-readme-stats.vercel.app/api/pin?username=gunrock&repo=essentials&theme=dracula)](https://github.com/gunrock/essentials)
