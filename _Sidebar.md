@@ -16,6 +16,9 @@ Ph.D. works and important research contributions.
 - [[Gunrock]] - GPU Graph Analytics
 - [[Load-balancing]] - Irregular-Parallel Computations on GPUs
 - [[Essentials]] - GPU/C++ Graph Analytics Simplified
+- Improved Scheduling for Dense Linear-Algebra
+- Load balancing Sparse-Tensor Tensor (SpTT) Contractions
+- GPU Fusion/Mosaic: Multi-GPU Virtualization
 
 ## 🐣 Fun Projects
 Some research, some fun stuff.
