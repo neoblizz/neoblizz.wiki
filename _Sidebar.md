@@ -18,7 +18,7 @@ Ph.D. works and important research contributions.
 - [[Essentials]] - GPU/C++ Graph Analytics Simplified
 - Improved Scheduling for Dense Linear-Algebra
 - Load balancing Sparse-Tensor Tensor (SpTT) Contractions
-- GPU Fusion/Mosaic: Multi-GPU Virtualization
+- GPU Fusion/Mosaic: Multi-GPU Virtualization in CUDART and CUDA Driver
 
 ## 🐣 Fun Projects
 Some research, some fun stuff.
