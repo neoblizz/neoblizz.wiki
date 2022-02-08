@@ -35,7 +35,7 @@ Projects I have planned for the future.
 - Guide to CUDA Optimizations
 - ...
 
-## Projects I Help Maintain
+## 🦜 Projects I Help Maintain
 - [gunrock/gunrock](https://github.com/gunrock/gunrock)
 - [gunrock/essentials](https://github.com/gunrock/essentials)
 - [moderngpu/moderngpu](https://github.com/moderngpu/moderngpu)
