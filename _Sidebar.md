@@ -35,6 +35,13 @@ Projects I have planned for the future.
 - Guide to CUDA Optimizations
 - ...
 
+## Projects I Help Maintain
+- [gunrock/gunrock](https://github.com/gunrock/gunrock)
+- [gunrock/essentials](https://github.com/gunrock/essentials)
+- [moderngpu/moderngpu](https://github.com/moderngpu/moderngpu)
+- [spmv](https://github.com/neoblizz/spmv)
+- [cupti-plus-plus](https://github.com/neoblizz/cupti-plus-plus)
+
 ## 🦉 Journey
 My personal blog.
 - ...
