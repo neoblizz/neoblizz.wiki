@@ -24,9 +24,9 @@ Ph.D. works and important research contributions.
 ## 🐣 Fun Projects
 Some research, some fun stuff.
 - [[Boids++]]
-- [[Blender & Inverse Kinematics]]
-- [[CUDAGL]]
-- [[CUPTI++]]
+- [Blender & Inverse Kinematics](https://github.com/neoblizz/inverse-kinematics)
+- [CUDAGL](https://github.com/neoblizz/cudagl)
+- [CUPTI++](https://github.com/neoblizz/cupti-plus-plus)
 - [Capturing Conditional Inheritance in C++](https://gist.github.com/neoblizz/254fc21a137346591f0b99e77b7469d2)
 - [Cybersecurity: Netflow Graph Processing using Gunrock](https://github.com/gunrock/netflow)
 
