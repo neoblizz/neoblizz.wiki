@@ -41,6 +41,7 @@ Projects I have planned for the future.
 - [gunrock/essentials](https://github.com/gunrock/essentials)
 - [moderngpu/moderngpu](https://github.com/moderngpu/moderngpu)
 - [spmv](https://github.com/neoblizz/spmv)
+- [gunrock/essentials-cpp](https://github.com/gunrock/essentials-cpp)
 - [cupti-plus-plus](https://github.com/neoblizz/cupti-plus-plus)
 
 ## 🦉 Journey
