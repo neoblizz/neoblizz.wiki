@@ -1,6 +1,6 @@
-**Muhammad Osama**, Serban D. Porumbescu, and John D. Owens. **Essentials of Parallel Graph Analytics.** *In Proceedings of the 36th IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW 2022*, May 2022.
-
 **Muhammad Osama**, Duane Merrill, Cris Cecka, Michael Garland, and John D. Owens. **Stream-K: Work-centric Parallel Decomposition for Dense Matrix-Matrix Multiplication on the GPU.** _Under review process._
+
+**Muhammad Osama**, Serban D. Porumbescu, and John D. Owens. **Essentials of Parallel Graph Analytics.** *In Proceedings of The 36th IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW 2022*, May 2022.
 
 **Muhammad Osama**, Minh Truong, Carl Yang, Aydin Buluç and John D. Owens. **Graph Coloring on the GPU.** *In Proceedings of The 33rd IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW 2019*, pages 231–240, May 2019.
 
