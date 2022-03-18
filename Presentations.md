@@ -1,5 +1,6 @@
 - **GPU Graph Analytics and Irregular Computations** Advanced Micro Devices, Inc. California, Jan 2022.
 - **Load-Balancing Abstraction for GPUs** Facebook, Inc. California, July 2021.
+- **GPU Load-Balancing for Irregular Computations** Apple, Inc. California, Apr 2020.
 - **Open-Source Practices with the Gunrock Library** FOSDEM, Belgium, Feb 2020.
 - **GPU Load-Balancing for Sparse Computation** GI-Dagstuhl - Algorithms for Big Data, Germany, Sep 2019.
 - **Strawman API & Abstractions for GPU Load Balancing** Symphony at NVIDIA, California, March 2019.
