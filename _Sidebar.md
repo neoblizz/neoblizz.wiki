@@ -53,3 +53,4 @@ Random, useful notes.
 - [Streams synchronization](https://gist.github.com/neoblizz/add4e3fde36fb6628eaf7c2277112844) by Stephen Jones
 - [Streaming data as iterators](https://gist.github.com/neoblizz/8562bdea7cd39132498a4e3ddfd9efa4)
 - [lb](https://github.com/neoblizz/lb)
+- [C++ Tricks](https://dhollman.github.io/presentations/cppcon-2021/what-you-can-learn-from-being-too-cute.html) by Daisy Hollman
