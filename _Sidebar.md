@@ -17,9 +17,9 @@ Ph.D. works and important research contributions.
 - [[Load-balancing]] - Irregular-Parallel Computations on GPUs
 - [[Essentials]] - GPU/C++ Graph Analytics Simplified
 - [Essentials of Parallel Graph Analytics](https://github.com/gunrock/essentials-cpp)
-- Improved Scheduling for Dense Linear-Algebra
-- Load balancing Sparse-Tensor Tensor (SpTT) Contractions
-- [GPU Fusion/Mosaic: Multi-GPU Virtualization in CUDART and CUDA Driver](https://github.com/owensgroup/nvfusion)
+- 🔒Improved Scheduling for Dense Linear-Algebra
+- 🔒Load balancing Sparse-Tensor Tensor (SpTT) Contractions
+- 🔒[GPU Fusion/Mosaic: Multi-GPU Virtualization in CUDART and CUDA Driver](https://github.com/owensgroup/nvfusion)
 
 ## 🐣 Fun Projects
 Some research, some fun stuff.
