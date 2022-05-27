@@ -23,7 +23,7 @@ Ph.D. works and important research contributions.
 
 ## 🐣 Fun Projects
 Some research, some fun stuff.
-- [[Boids++]]
+- [Boids++](https://github.com/neoblizz/boids/blob/master/docs/boids%2B%2B.pdf)
 - [Blender & Inverse Kinematics](https://github.com/neoblizz/inverse-kinematics)
 - [CUDAGL](https://github.com/neoblizz/cudagl)
 - [CUPTI++](https://github.com/neoblizz/cupti-plus-plus)
