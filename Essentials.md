@@ -4,3 +4,4 @@ I recommend reading about [Gunrock](https://github.com/neoblizz/neoblizz/wiki/Gu
 - 🌿 [Documentation](https://github.com/gunrock/essentials/wiki) & [API](https://github.com/gunrock/essentials/wiki/API)
 - 🐚 [Writing a new graph algorithm](https://github.com/gunrock/essentials/wiki/How-to-write-a-new-graph-algorithm)
 - :octocat: [gunrock/essentials](https://github.com/gunrock/essentials)
+- Read more about [Essentials of Parallel Graph Analytics](https://github.com/gunrock/essentials-cpp)
