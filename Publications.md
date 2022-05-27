@@ -1,3 +1,5 @@
+Cameron Shinn, Collin Michael McCarthy, **Muhammad Osama**, Saurav Muralidharan, John D. Owens. **The Sparsity Roofline.** _Under review process._
+
 **Muhammad Osama**, Duane Merrill, Cris Cecka, Michael Garland, and John D. Owens. **Stream-K: Work-centric Parallel Decomposition for Dense Matrix-Matrix Multiplication on the GPU.** _Under review process._
 
 **Muhammad Osama**, Serban D. Porumbescu, and John D. Owens. **Essentials of Parallel Graph Analytics.** *In Proceedings of The 36th IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW 2022*, May 2022.
