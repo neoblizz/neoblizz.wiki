@@ -27,13 +27,13 @@ I have been part of the gunrock team since I joined the research group in 2015, 
 
 #### (2) Gunrock's core contributions
 - Helped refactor code along with Yuechao Pan (v1.x)[<sup>[2]</sup>](#footnotes)
-- [Gunrock/Essentials](https://github.com/gunrock/essentials/wiki): modern C++ based refactor
+- [Gunrock/Essentials](https://github.com/gunrock/essentials/wiki): modern C++ based refactor[<sup>[3]</sup>](#footnotes)
 - Improved load-balancing schemes, more on that later
 - Profiling of some of the core kernels
 - NVIDIA's architecture tuning for Pascal, Volta, and Turing
 
 #### (3) Application-level contributions
-- Graph Coloring[<sup>[3]</sup>](#footnotes)
+- Graph Coloring[<sup>[4]</sup>](#footnotes)
 - Geolocation
 - Shared-Nearest Neighbors
 - K-Nearest Neighbors
@@ -47,4 +47,5 @@ I have been part of the gunrock team since I joined the research group in 2015, 
 ## Footnotes
 1. Yangzihao Wang, Yuechao Pan, Andrew Davidson, Yuduo Wu, Carl Yang, Leyuan Wang, **Muhammad Osama**, Chenshan Yuan, Weitang Liu, Andy T. Riffel, and John D. Owens. **Gunrock: GPU Graph Analytics.** ACM Transactions on Parallel Computing, 4(1):3:1–3:49, August 2017.
 2. Gunrock: GPU Graph Analytics (url: https://github.com/gunrock/gunrock/releases)
-3. **Muhammad Osama**, Minh Truong, Carl Yang, Aydin Buluç and John D. Owens. **Graph Coloring on the GPU.** In Proceedings of the 33rd IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW '19, pages 231–240, May 2019.
+3. **Muhammad Osama**, Serban D. Porumbescu, and John D. Owens. **Essentials of Parallel Graph Analytics.** *In Proceedings of The 36th IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW 2022*, May 2022.
+4. **Muhammad Osama**, Minh Truong, Carl Yang, Aydin Buluç and John D. Owens. **Graph Coloring on the GPU.** In Proceedings of the 33rd IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW '19, pages 231–240, May 2019.
