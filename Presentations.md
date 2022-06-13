@@ -1,4 +1,5 @@
-- **Expressing High-Performance Irregular Computations on the GPU** Advanced Micro Devices, Inc. California, Jun 2022.
+- **Expressing High-Performance Irregular Computations on the GPU** Algorithms, Google LLC. New York, Jun 2022.
+- **Expressing High-Performance Irregular Computations on the GPU** HPC, Advanced Micro Devices, Inc. California, Jun 2022.
 - **GPU Graph Analytics and Irregular Computations** Advanced Micro Devices, Inc. California, Jan 2022.
 - **Load-Balancing Abstraction for GPUs** Facebook, Inc. California, July 2021.
 - **GPU Load-Balancing for Irregular Computations** Apple, Inc. California, Apr 2020.
