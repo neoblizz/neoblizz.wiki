@@ -39,6 +39,7 @@ Projects I have planned for the future.
 ## 🦜 Projects I Help(ed) Maintain
 - [gunrock/loops](https://github.com/gunrock/loops)
 - [gunrock/gunrock](https://github.com/gunrock/gunrock)
+- [stdgraph/graph-v2](https://github.com/stdgraph/graph-v2)
 - [gunrock/essentials](https://github.com/gunrock/essentials)
 - [moderngpu/moderngpu](https://github.com/moderngpu/moderngpu)
 - [spmv](https://github.com/neoblizz/spmv)
