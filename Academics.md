@@ -1,5 +1,6 @@
-### 🐴 [University of California](https://ucdavis.edu/), Davis [2015 - Present] 
+### 🐴 [University of California](https://ucdavis.edu/), Davis [2015 - 2022] 
 - **Ph.D. Student, Electrical and Computer Engineering**
+- **M.S. Student, Electrical and Computer Engineering**
 - **Advisor:** Prof. John D. Owens
 - **Research Interests:** Load Balancing, Parallel Programming, General Purpose
 GPU Computing, Graph Processing, Computer Graphics, and Machine
