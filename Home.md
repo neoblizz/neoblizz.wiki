@@ -1,7 +1,7 @@
 #### ⚛️ Research Interests — Parallel Programming, Programming Systems and Architecture, Load-Balancing for Parallel Architectures, Modern C++, Graph Processing, Graphics, Games.
 
 ### :wave: Hi.
-Meet me, **Muhammad Osama**. I intend to use this page as means to document what I have done so far in the academic world. Somehow, from the cloudy-gloomy weather of the **University of Washington, Seattle**, where I got my Bachelor of Science degree in Electrical Engineering, I ended up in the ever-so-sunny California. I am currently a *Ph.D. candidate* at the Electrical and Computer Engineering department at the **University of California, Davis**, working with **Professor John Owens** and other brilliant students on some really cool stuff — keep reading to find out more!
+Meet me, **Muhammad Osama**. I intend to use this page as means to document what I have done so far in the academic world. Somehow, from the cloudy-gloomy weather of the **University of Washington, Seattle**, where I got my Bachelor of Science degree in Electrical Engineering, I ended up in the ever-so-sunny California. I completed my *Ph.D.* at the Electrical and Computer Engineering department at the **University of California, Davis**, working with **Professor John Owens** and other brilliant students on some really cool stuff. I am currently employed as a full-time researcher @AMD — keep reading to find out more!
 
 * 🎴 mosama at ucdavis dot edu
 * 🔥 [github/neoblizz](https://github.com/neoblizz)
@@ -21,11 +21,11 @@ Meet me, **Muhammad Osama**. I intend to use this page as means to document what
 ### :mushroom: Featured research.
 I am the lead developer of the following projects (`gunrock/gunrock` 2019-2022). Read more about how I have been involved with the following projects on their respective pages on the right menu under "Research Projects". Star the following projects to support me, thank you!
 
-[![Loops Card](https://github-readme-stats.vercel.app/api/pin?username=gunrock&repo=loops&theme=dracula)](https://github.com/gunrock/loops)
-[![Gunrock Card](https://github-readme-stats.vercel.app/api/pin?username=gunrock&repo=gunrock&theme=dracula)](https://github.com/gunrock/gunrock)
-[![stdgraph Card](https://github-readme-stats.vercel.app/api/pin?username=stdgraph&repo=graph-v2&theme=dracula)](https://github.com/stdgraph/graph-v2)
-[![Essentials Card](https://github-readme-stats.vercel.app/api/pin?username=gunrock&repo=essentials&theme=dracula)](https://github.com/gunrock/essentials) 
-[![SSSP](https://github-readme-stats.vercel.app/api/pin?username=gunrock&repo=sssp&theme=dracula)](https://github.com/gunrock/sssp)
+| [![Gunrock Card](https://github-readme-stats.vercel.app/api/pin?username=gunrock&repo=gunrock&theme=dracula)](https://github.com/gunrock/gunrock)          |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [![Loops Card](https://github-readme-stats.vercel.app/api/pin?username=gunrock&repo=loops&theme=dracula)](https://github.com/gunrock/loops)                |
+| [![Essentials Card](https://github-readme-stats.vercel.app/api/pin?username=gunrock&repo=essentials&theme=dracula)](https://github.com/gunrock/essentials) |
+| [![SSSP](https://github-readme-stats.vercel.app/api/pin?username=gunrock&repo=sssp&theme=dracula)](https://github.com/gunrock/sssp)                        |
 
 ### :space_invader: More about me.
 - 🌱 [Education](https://github.com/neoblizz/neoblizz/wiki/Academics)
