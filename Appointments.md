@@ -1,16 +1,18 @@
+### 🍁 Advanced Micro Devices, Inc. -- Santa Clara, CA
+[2022 - Present] **Research Development Software Engineer** – *Research Org*
 
 ### 🐴 University of California -- Davis, CA
-[2015 - Present] **Graduate Researcher** – *Institute of Data Analysis and Visualization*
+[2015 - 2022] **Graduate Researcher** – *Institute of Data Analysis and Visualization*
 - GPU Load-Balancing Library for Irregular Workloads
 - Gunrock: GPU Graph Analytics
 - Essentials: Simplified GPU Graph Analytics using CUDA/C++
 
-### 🍃 NVIDIA -- Santa Clara, CA
+### 🍃 NVIDIA Corporation -- Santa Clara, CA
 [Summer 2019/20] **Research Intern** – *Programming Systems and Applications Research Group*
 - Improved work decomposition for dense linear algebra (GEMM)
 - Load-Balanced sparse tensor-dense tensor contractions (SpTT)
 
-### 🍃 NVIDIA -- Santa Clara, CA
+### 🍃 NVIDIA Corporation -- Santa Clara, CA
 [Summer 2017/18] **Software Engineering Intern** – *CUDA User Mode Driver Group*
 - Study of application memory access patterns across GPUs using fast interconnects
 - Multi-GPU Virtualization in CUDART and CUDA Driver
