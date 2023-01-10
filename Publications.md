@@ -1,6 +1,11 @@
-Cameron Shinn, Collin Michael McCarthy, **Muhammad Osama**, Saurav Muralidharan, John D. Owens. **The Sparsity Roofline.** _Under review process._
+**Muhammad Osama**, Serban D. Porumbescu, and John D. Owens. **A Programming Model for GPU Load Balancing.** *In Proceedings of the 28th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming, PPoPP 2023*, February-March 2023.
 
-**Muhammad Osama**, Duane Merrill, Cris Cecka, Michael Garland, and John D. Owens. **Stream-K: Work-centric Parallel Decomposition for Dense Matrix-Matrix Multiplication on the GPU.** _Under review process._
+**Muhammad Osama**, Duane Merrill, Cris Cecka, Michael Garland, and John D. Owens. **Stream-K: Work-centric Parallel Decomposition for Dense Matrix-Matrix Multiplication on the GPU.**
+
+**Muhammad Osama.** **[GPU Load Balancing.](https://arxiv.org/pdf/2212.08964.pdf)** *Doctoral dissertation, University of California, Davis*, December 2022.
+
+
+Cameron Shinn, Collin Michael McCarthy, **Muhammad Osama**, Saurav Muralidharan, John D. Owens. **The Sparsity Roofline.** _Under review process._
 
 **Muhammad Osama**, Serban D. Porumbescu, and John D. Owens. **Essentials of Parallel Graph Analytics.** *In Proceedings of The 36th IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW 2022*, pages 314-317, May 2022.
 
