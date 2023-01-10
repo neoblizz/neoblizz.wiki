@@ -1,5 +1,5 @@
 ### 🍁 Advanced Micro Devices, Inc. -- Santa Clara, CA
-[2022 - Present] **Research Development Software Engineer** – *Research Org*
+[2022 - Present] **Research Development Software Engineer** – *AMD Research*
 
 ### 🐴 University of California -- Davis, CA
 [2015 - 2022] **Graduate Researcher** – *Institute of Data Analysis and Visualization*
