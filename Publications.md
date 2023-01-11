@@ -1,6 +1,6 @@
 **Muhammad Osama**, Serban D. Porumbescu, and John D. Owens. **A Programming Model for GPU Load Balancing.** *In Proceedings of the 28th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming, PPoPP 2023*, February-March 2023.
 
-**Muhammad Osama**, Duane Merrill, Cris Cecka, Michael Garland, and John D. Owens. **[Stream-K: Work-centric Parallel Decomposition for Dense Matrix-Matrix Multiplication on the GPU.](https://arxiv.org/abs/2301.03598)**
+**Muhammad Osama**, Duane Merrill, Cris Cecka, Michael Garland, and John D. Owens. **[Stream-K: Work-centric Parallel Decomposition for Dense Matrix-Matrix Multiplication on the GPU.](https://arxiv.org/abs/2301.03598)** *arXiv*, January 2023.
 
 **Muhammad Osama.** **[GPU Load Balancing.](https://arxiv.org/pdf/2212.08964.pdf)** *Doctoral dissertation, University of California, Davis*, December 2022.
 
