@@ -7,5 +7,5 @@
 - **GPU Load-Balancing for Sparse Computation** GI-Dagstuhl - Algorithms for Big Data, Germany, Sep 2019.
 - **Strawman API & Abstractions for GPU Load Balancing** Symphony at NVIDIA, California, March 2019.
 - **Gunrock: High-Performance GPU Graph Analytics** CCGrid, Washington, D.C., May 2018.
-- **Writing Graph Primitives with Gunrock** GPU Technology Conference, California, March 2018.
+- [**Writing Graph Primitives with Gunrock**](https://on-demand.gputechconf.com/gtc/2018/presentation/s8594-latest-development-of-the-gunrock-graph-processing-library-on-gpus.pdf) GPU Technology Conference, California, March 2018.
 - **Gunrock: GPU Graph Analytics** Annual Industrial Affiliates Conference, California, May 2017.
