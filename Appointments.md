@@ -1,5 +1,6 @@
 ### 🍁 Advanced Micro Devices, Inc. -- Santa Clara, CA
-[2022 - Present] **Research Development Software Engineer** – *AMD Research*
+- [2024 - Present] **Senior Member of Technical Staff (SMTS), Research Development Software Engineer** – *AMD Research and Advanced Development (RAD)*
+- [2022 - 2024] **Member of Technical Staff (MTS), Research Development Software Engineer** – *AMD Research and Advanced Development (RAD)*
 
 ### 🐴 University of California -- Davis, CA
 [2015 - 2022] **Graduate Researcher** – *Institute of Data Analysis and Visualization*
