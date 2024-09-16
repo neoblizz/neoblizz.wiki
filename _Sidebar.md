@@ -1,7 +1,7 @@
 ## 🐧 [[Home]]
 - mosama at ucdavis dot edu
 - [github/neoblizz](https://github.com/neoblizz)
-- [Resume](https://drive.google.com/file/d/1dLBFb66X3oLZ64fU098J1tAPkoFiotyt/view?usp=sharing)
+- [Resume](https://docs.google.com/document/d/1y3Ses-nd_IT-vH1aY1bgnr8qXWPtHhHZI-PkboZpSig/pub)
 - [LinkedIn](https://www.linkedin.com/in/muhammado/)
 
 ## 🐦 Personal
