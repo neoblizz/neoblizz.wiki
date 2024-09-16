@@ -1,3 +1,7 @@
+- **Spatially-Aware Load-Balanced Compute**			Portal, Stanford University, California, Sep 2024.
+- **Seer: Predictive Runtime Kernel Selection**			CGO, Edinburgh, Scotland, March 2024.
+- **The State of GEMM on GPUs**				Google Research, Google LLC, Online, May 2023.
+- **A Programming Model for GPU Load Balancing**		PPoPP, Montreal, Canada, March 2023.
 - [**Expressing High-Performance Irregular Computations on the GPU (Graph Analytics)**](https://www.youtube.com/watch?v=CV3dFkq_vHI) Algorithms, Google LLC. New York, Jun 2022.
 - **Expressing High-Performance Irregular Computations on the GPU (Sparse-Matrices)** HPC, Advanced Micro Devices, Inc. California, Jun 2022.
 - **GPU Graph Analytics and Irregular Computations** Advanced Micro Devices, Inc. California, Jan 2022.
