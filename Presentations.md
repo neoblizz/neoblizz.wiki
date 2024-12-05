@@ -1,4 +1,4 @@
-- **Spatially-Aware Load-Balanced Compute**			Portal, Stanford University, California, Sep 2024.
+- **Spatial Architectures within Modern GPUs**			Portal, Stanford University, California, Sep 2024.
 - **Seer: Predictive Runtime Kernel Selection**			CGO, Edinburgh, Scotland, March 2024.
 - **The State of GEMM on GPUs**				Google Research, Google LLC, Online, May 2023.
 - **A Programming Model for GPU Load Balancing**		PPoPP, Montreal, Canada, March 2023.
