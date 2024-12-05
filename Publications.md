@@ -1,3 +1,5 @@
+Harisankar Sadasivan, **Muhammad Osama**, Maksim Podkorytov, Carlus Huang, Jun Liu. **[Stream-K++: Adaptive GPU GEMM Kernel Scheduling and Selection using Bloom Filters.](https://arxiv.org/abs/2408.11417)** *arXiv*, August 2024.
+
 Ryan Swann, Muhammad Osama, Karthik Sangaiah, and Jalal Mahmud. **[Seer: Predictive Runtime Kernel Selection for Irregular Problems.](https://arxiv.org/abs/2403.17017v1)** IEEE/ACM International Symposium on Code Generation and Optimization (CGO), CGO 2024, March 2024.
 
 **Muhammad Osama**, Serban D. Porumbescu, and John D. Owens. **[A Programming Model for GPU Load Balancing.](https://arxiv.org/abs/2301.04792)** *In Proceedings of the 28th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming, PPoPP 2023*, February–March 2023.
