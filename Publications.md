@@ -1,4 +1,4 @@
-William Hu, Drew Wadsworth, Sean Siddens, Stanley Winata, Daniel Y. Fu, Ryan Swann, **Muhammad Osama**, Christopher R´e, and Simran Arora **[HipKittens: _Fast_ and _Furious_ AMD Kernels]** *Ninth Annual Conference on Machine Learning and Systems, MLSys 2026*, May 2026.
+William Hu, Drew Wadsworth, Sean Siddens, Stanley Winata, Daniel Y. Fu, Ryan Swann, **Muhammad Osama**, Christopher R´e, and Simran Arora **[HipKittens: _Fast_ and _Furious_ AMD Kernels](https://arxiv.org/abs/2511.08083)** *Ninth Annual Conference on Machine Learning and Systems, MLSys 2026*, May 2026.
 
 Harisankar Sadasivan, **Muhammad Osama**, Maksim Podkorytov, Carlus Huang, Jun Liu. **[Stream-K++: Adaptive GPU GEMM Kernel Scheduling and Selection using Bloom Filters.](https://arxiv.org/abs/2408.11417)** *arXiv*, August 2024.
 
