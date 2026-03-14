@@ -1,4 +1,4 @@
-William Hu, Drew Wadsworth, Sean Siddens, Stanley Winata, Daniel Y. Fu, Ryan Swann, **Muhammad Osama**, Christopher R´e, and Simran Arora **[HipKittens: _Fast_ and _Furious_ AMD Kernels.](https://arxiv.org/abs/2511.08083)** *Ninth Annual Conference on Machine Learning and Systems, MLSys 2026*, May 2026.
+William Hu, Drew Wadsworth, Sean Siddens, Stanley Winata, Daniel Y. Fu, Ryan Swann, **Muhammad Osama**, Christopher Re, and Simran Arora **[HipKittens: _Fast_ and _Furious_ AMD Kernels.](https://arxiv.org/abs/2511.08083)** *Ninth Annual Conference on Machine Learning and Systems, MLSys 2026*, May 2026.
 
 Ryan Swann, **Muhammad Osama**, Xiaohu Guo, Bryant Nelson, Lixun Zhang, Alex Brown, Yen Ong, Ali Yazdani, Sean Siddens, Ganesh Dasika, Alex Underwood. [**tritonBLAS: Triton-based Analytical Approach for GEMM Kernel Parameter Selection.**](https://arxiv.org/abs/2512.04226) *arXiv*, Feb 2026.
 
