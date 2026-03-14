@@ -2,7 +2,7 @@ William Hu, Drew Wadsworth, Sean Siddens, Stanley Winata, Daniel Y. Fu, Ryan Swa
 
 Ryan Swann, **Muhammad Osama**, Xiaohu Guo, Bryant Nelson, Lixun Zhang, Alex Brown, Yen Ong, Ali Yazdani, Sean Siddens, Ganesh Dasika, Alex Underwood. [**tritonBLAS: Triton-based Analytical Approach for GEMM Kernel Parameter Selection.**](https://arxiv.org/abs/2512.04226) *arXiv*, Feb 2026.
 
-Harisankar Sadasivan, **Muhammad Osama**, Maksim Podkorytov, Carlus Huang, Jun Liu. **[Stream-K++: Adaptive GPU GEMM Kernel Scheduling and Selection using Bloom Filters.](https://arxiv.org/abs/2408.11417)** *arXiv*, August 2024.
+Harisankar Sadasivan, **Muhammad Osama**, Maksim Podkorytov, Carlus Huang, Jun Liu. **[Stream-K++: Adaptive GPU GEMM Kernel Scheduling and Selection using Bloom Filters.](https://arxiv.org/abs/2408.11417)** *[ISC 2025](https://icl.utk.edu/~luszczek/conf/2025/h3/)*, June 2025.
 
 Ryan Swann, **Muhammad Osama**, Karthik Sangaiah, and Jalal Mahmud. **[Seer: Predictive Runtime Kernel Selection for Irregular Problems.](https://arxiv.org/abs/2403.17017v1)** IEEE/ACM International Symposium on Code Generation and Optimization (CGO), CGO 2024, March 2024.
 
