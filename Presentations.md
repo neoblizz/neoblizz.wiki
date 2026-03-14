@@ -1,3 +1,4 @@
+- **Stream-K++: Adaptive GPU GEMM Kernel Selection and Scheduling for AI using Bloom Filters**			ISC-HPC, Hamburg, Germany. June 2025.
 - **Spatial Architectures within Modern GPUs**			Portal, Stanford University, California, Sep 2024.
 - **Seer: Predictive Runtime Kernel Selection**			CGO, Edinburgh, Scotland, March 2024.
 - **The State of GEMM on GPUs**				Google Research, Google LLC, Online, May 2023.
